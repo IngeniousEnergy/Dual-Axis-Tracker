@@ -1,0 +1,9 @@
+A dual Axis Tracker:
+Develop a dual axis solar tracker for 8 solar panels arrangement tracking the sun for maximum energy production. The tracker will be installed and anchored to a concrete pad.
+1-	The system will have solar panels of a minimum capacity of 600W and total nominal capacity of 5 kW DC.
+2-	The tracker will have a single column anchored to the concrete pad.
+3-	The tracker will be designed to support the solar panels, stands the snow accumulation and the design wind speed extracted from ASHRAE for the region of Niagara Falls, Ontario. 
+4-	The tracker will have all necessary motors and control components to track the maximum irradiation and turn with the sun for maximum energy production.
+5-	Use galvanized steel for all supporting structural suitable for the location weather conditions.
+6-	The tracker will have a standalone PLC and necessary power supply and UPS.
+7-	The power supply for the motors is 110V / 1 phase / 60 Hz and the control low voltage is 24 V.
